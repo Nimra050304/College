@@ -1,0 +1,17 @@
+man ls
+pwd
+ls
+cd ~
+cd ..
+cd ~
+mkdir osPractice
+cd osPractice
+touch sampleFile.txt
+echo "This is my try at Linux." > sampleFile.txt
+cat sampleFile.txt
+ls -l
+rm sampleFile.txt
+cd ..
+rmdir osPractice
+clear
+# exit  # closes the shell

@@ -1,0 +1,8 @@
+touch sampleFile.txt
+ls -l sampleFile.txt
+chmod +x sampleFile.txt
+chmod 775 sampleFile.txt
+ls -l sampleFile.txt
+chmod a-w sampleFile.txt
+ls -l sampleFile.txt
+chmod u+w sampleFile.txt
